@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FlutterRapidsnarkExample</string>
+    <string name="import_credentials">Import credentials</string>
+</resources>
